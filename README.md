@@ -1,13 +1,8 @@
-# CSE Block Navigator — Java / OOP graph core
+# College Navigator | Jyothi Engineering College
 
-Jyothi Engineering College, CSE (WAB) block, Level 1.
+[Try the map](https://college-navigator-sepia.vercel.app/) · [Case study](https://aadhilnandanm.netlify.app/work/college-navigator)
 
-This is the navigation core only: the room and corridor model, the graph, and
-Dijkstra's shortest path. There is no front end here. The browser map is a
-separate piece of work that reads the **same three JSON files** in `data/`, so
-both sides always agree on the building.
-
----
+Find a route between rooms in the CSE block. The Java core uses Dijkstra’s algorithm on a 48-node graph spanning 18 rooms. The browser interface and Java core share the building data in `data/`.
 
 ## Running it
 
